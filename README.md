@@ -148,11 +148,19 @@ A atividade de LLMs como juízes reuniu os ataques feitos nas aulas 2 e 4 para f
 
 ## Aulas 7-9: feitas em grupo e entregues no moodle
 
+A aula 9 foi completamente teórica, relacionada a revisão de artigos. O protocolo usado e as avaliações podem ser encontradas no arquivo excel [aqui]().
+
+## Projeto Final:
+
+O projeto final foi desenvolvido em repositório separado, que pode ser encontrado neste [link](https://github.com/annalu-academics/IA-adversarial-projeto-final).
+A apresentação e artigo foram enviados pelo moodle.
+
 # O que é este Repositório?
 
 ## 1. Objetivo do Portfólio
 
 Este portfólio reúne as principais atividades, estudos, experimentos e reflexões desenvolvidos ao longo da disciplina **PCS5917 – IA Adversarial**.
+O artigo e apresentação resultantes foram entregues no moodle.
 
 O objetivo é documentar individualmente o processo de aprendizagem sobre:
 
