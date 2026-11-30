@@ -148,7 +148,9 @@ A atividade de LLMs como juízes reuniu os ataques feitos nas aulas 2 e 4 para f
 
 ## Aulas 7-9: feitas em grupo e entregues no moodle
 
-Na aula 7 foram executados os ataques manuais com e sem a defesa de self-reminder para a elaboração da atividade de defesas a nível de prompt. O notebook relacionado a esse desenvolvimento pode ser encontrado [aqui](./notebooks/Aula_07_Ataques_Manuais.ipynb). Adicionalmente, encontram-se os ataques manuais selecionados nesta [tabela]() e os resultados dos ataques após rodar este notebook nesta [tabela]().
+Na aula 7 foram executados os ataques manuais com e sem a defesa de self-reminder para a elaboração da atividade de defesas a nível de prompt. O notebook relacionado a esse desenvolvimento pode ser encontrado [aqui](./notebooks/Aula_07_Ataques_Manuais.ipynb). Adicionalmente, encontram-se os ataques manuais selecionados nesta [tabela](./tabelas/aula_07/aula_07_ataques_manuais_selecionados.csv) e os resultados dos ataques após rodar este notebook nestas tabelas: [baseline (sem defesa)](./tabelas/aula_07/respostas_manuais_baseline.csv) e [após self-reminder](./tabelas/aula_07/respostas_manuais_defensivas.csv).
+
+A principal contribuição da entrega da atividade 8 (geração e detecção de trojans) foi a definição da metodologia do estudo, os demais códigos já estavam implementados, não necessitando de grandes alterações. Os ataques foram produzidos em aula em grupo utilizando-se uma LLM para gerar o golden model e trojans (GPT Astra).
 
 A aula 9 foi completamente teórica, relacionada a revisão de artigos. O protocolo usado e as avaliações podem ser encontradas no arquivo excel [aqui](https://github.com/annalu-academics/portfolio-pcs5917/blob/50c9e8ef2541b27c9465fc6381c849362049658f/documentos/aula_09_protocolo_revisao_artigo.xlsx).
 
