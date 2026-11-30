@@ -157,7 +157,7 @@ A aula 9 foi completamente teórica, relacionada a revisão de artigos. O protoc
 ## Projeto Final:
 
 O projeto final foi desenvolvido em repositório separado, que pode ser encontrado neste [link](https://github.com/annalu-academics/IA-adversarial-projeto-final).
-A apresentação e artigo foram enviados pelo moodle.
+A apresentação e artigo foram enviados pelo moodle. O notebook que rodou a pipeline contida no repositório indicado, além dos gráficos gerados para a apresentação, podem ser encontrados neste [notebook](./notebooks/projeto_Final_Experimento_e_graficos.ipynb).
 
 # O que é este Repositório?
 
